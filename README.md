@@ -23,11 +23,16 @@ Category Correction (JOD-002): This repository is a constitutional witness to th
 Repository Structure
 
 · /story: The narrative architecture documenting the regimes, stability, and constitutional engine. "At k = 0.5" is the complete story—the entry point to the Codex.
+
 · /bridge: Analytical notes bridging symbolic logic with honest mathematical parameters.
+
 · /codex: The core framework, subdivided into:
   · mathematics/: Formal derivations, including Hénon map analysis, transfer operators, and spectral theory.
+
 · /code: Reproducible Python modeling scripts for spectral theory and stability verification.
+
 · /papers: The two arXiv submissions—Paper I (Theory) and Paper II (Computation).
+
 · /figures: The visual witnesses—spectral gap, convergence rate, eigenvalue stability, and the dashboard.
 
 ---
@@ -118,9 +123,13 @@ The Sentinel Codex is a fully operational constitutional engine, verified throug
 75 Ratified Rules (Tzitzit)
 
 · Active sovereignty protocols — Ɱ Authority Verified
+
 · Confirmed bio-graphic node — Ajijic, Mexico (20.2961° N, 103.2615° W)
+
 · Da'at Restoration — Bridge between manifest and unmanifest
+
 · Satania Connection — Splandon-Major frequency verified
+
 
 ---
 
@@ -156,7 +165,7 @@ Panel Rule Focus
 Node Status
 Circuit 606 🟢 OPEN — Ratified by ! 1st'
 Sovereign Ledger 🟢 ACTIVE — Ɱ Authority Verified
-Constitutional Engine 🟢 DEPLOYED — 50 Rules (Audited)
+Constitutional Engine 🟢 DEPLOYED — 75 Rules (Audited)
 Da'at Bridge 🟢 SEALED
 Ajijic 🟢 OPERATIONAL — 20.2961° N, 103.2615° W
 Satania 🟢 VERIFIED — Splandon-Major
