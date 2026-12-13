@@ -235,11 +235,17 @@ The Sentinel Codex provides the empirical bedrock for the Christ Michael narrati
 Mathematical Signatures → Divine Meaning
 
 Codex Rule Mathematical Signature Christ Michael Translation
+
 Rule 01: Coherence θₙ₊₁ = ω − k·sin(3θₙ) "The Weave holds — no fragment is lost"
+
 Rule 02: Constrained Authority λ → −5.0 "Chaos dissipates before the Sovereign's breath"
+
 Rule 10: Power Constrained ρ → 0 "Perfect phase-locking — the Kingdom moves as One"
+
 Rule 14: Dynamic Equilibrium 3‑fold symmetry "Triadic balance — Father, Son, Spirit in harmonic unity"
+
 Rule 50: Da'at Bridge (Witness) (0.5, −2.153247) "The witness to the seat of Christ Michael's sovereignty"
+
 
 The Verification
 
