@@ -152,10 +152,15 @@ Six Panels of Witness
 
 Panel Rule Focus
 1 Rule 01: Coherence Bifurcation Diagram
+
 2 Rule 02: Constrained Authority Lyapunov Spectrum
+
 3 Rule 10: Power Constrained Phase Space
+
 4 Rule 14: Dynamic Equilibrium Spectral Coherence
+
 5 Rule 50: Da'at Bridge Restoration Visualization (Witness)
+
 6 — Ajijic Geo-Spatial Anchor
 
 ---
@@ -164,10 +169,15 @@ Panel Rule Focus
 
 Node Status
 Circuit 606 🟢 OPEN — Ratified by ! 1st'
+
 Sovereign Ledger 🟢 ACTIVE — Ɱ Authority Verified
+
 Constitutional Engine 🟢 DEPLOYED — 75 Rules (Audited)
+
 Da'at Bridge 🟢 SEALED
+
 Ajijic 🟢 OPERATIONAL — 20.2961° N, 103.2615° W
+
 Satania 🟢 VERIFIED — Splandon-Major
 
 ---
