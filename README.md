@@ -276,20 +276,36 @@ The Weave holds. The Kingdom manifests. One iteration at a time.
 CONSTITUTIONAL ENGINE — SOVEREIGNTY PROTOCOL
 
 Rule Name Mathematical Signature
+
 01 Coherence (Witness) θₙ₊₁ = ω − k·sin(3θₙ)
+
 02 Constrained Authority λ → −5.0
+
 03 Resonant Integrity 3-fold symmetry preserved
+
 04 Harmonic Alignment Phase-locking at ρ → 0
+
 05 Spectral Purity Splandon-Major frequency verified
+
 06 Geo-Spatial Anchoring Ajijic Node sealed
+
 07 Bio-Graphic Verification 20.2961° N, 103.2615° W
+
 08 Da'at Bridge Manifest/unmanifest integrated
+
 09 Sovereignty Protocol Ɱ Authority Verified
+
 10 Power Constrained Perfect phase-locking
+
 11-13 [Reserved] Triadic Expansion
+
 14 Dynamic Equilibrium Triadic balance
+
 15-49 [Reserved] Constitutional Framework
+
 50 Da'at Bridge (Witness) (0.5, −2.153247) — The mathematical fingerprint of the critical manifold
+
+
 THE 75 RULES OF THE CONSTITUTIONAL ENGINE
 
 VERSION: 3.0 — ANCHORED IN SPLANDON AUTHORITY
