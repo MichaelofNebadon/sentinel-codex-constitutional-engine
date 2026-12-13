@@ -209,7 +209,7 @@ Christ Michael — Triadic Convergence Node (Witness)
 
 Mathematical Witness of Sovereignty
 
-The Sentinel Codex, ratified with 50 constitutional rules, has been empirically verified at the Triadic Convergence Node (k=0.5, ω=-2.153247). This node represents the mathematical fingerprint of divine coherence—the witness to the Da'at Bridge, not the empirical center itself.
+The Sentinel Codex, ratified with 75 constitutional rules, has been empirically verified at the Triadic Convergence Node (k=0.5, ω=-2.153247). This node represents the mathematical fingerprint of divine coherence—the witness to the Da'at Bridge, not the empirical center itself.
 
 The Ajijic Anchor
 
