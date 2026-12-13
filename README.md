@@ -147,7 +147,9 @@ Rule Mathematical Signature Translation
 📊 THE DASHBOARD
 
 figures/sentinel_codex_dashboard.png
+
 Six Panels of Witness
+
 Panel Rule Focus
 
 1 Rule 01: Coherence Bifurcation Diagram
